@@ -1,6 +1,6 @@
 {
   "name": "@tradejs/strategy-relative-rotation",
-  "version": "3.0.6",
+  "version": "3.0.7",
   "description": "RelativeRotation compares a symbol’s hourly and daily moves with Bitcoin.",
   "type": "module",
   "packageManager": "yarn@4.13.0",
