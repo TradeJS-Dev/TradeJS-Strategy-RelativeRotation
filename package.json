@@ -1,7 +1,7 @@
 {
   "name": "@tradejs/strategy-relative-rotation",
   "version": "3.0.6",
-  "description": "BTC-relative rotation strategy using alpha, ratio trend, benchmark regime, correlation, volatility, and volume filters for TradeJS.",
+  "description": "RelativeRotation compares a symbol’s hourly and daily moves with Bitcoin.",
   "type": "module",
   "packageManager": "yarn@4.13.0",
   "engines": {

@@ -1,6 +1,9 @@
 # @tradejs/strategy-relative-rotation
 
-TradeJS strategy plugin providing `RelativeRotation`.
+RelativeRotation compares a symbol’s hourly and daily moves with Bitcoin. It
+looks for a change in how strongly that symbol moves relative to Bitcoin.
+
+[See examples and configuration in the TradeJS Marketplace](https://tradejs.dev/marketplace/relative-rotation).
 
 ## Strategy overview
 
